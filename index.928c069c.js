@@ -1,0 +1,2 @@
+var r=document.querySelector("table"),e=!0,l=!1,t=void 0,n=!0,o=!1,a=void 0;try{for(var i,c=r.children[Symbol.iterator]();!(n=(i=c.next()).done);n=!0){var y=i.value;try{for(var d,u=y.children[Symbol.iterator]();!(e=(d=u.next()).done);e=!0){var f=d.value,v=f.children[1].cloneNode(!0);f.children[4].before(v)}}catch(r){l=!0,t=r}finally{try{e||null==u.return||u.return()}finally{if(l)throw t}}}}catch(r){o=!0,a=r}finally{try{n||null==c.return||c.return()}finally{if(o)throw a}}
+//# sourceMappingURL=index.928c069c.js.map
